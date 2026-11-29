@@ -14,7 +14,6 @@
 - 驗證：`python3 scripts/validate_site.py`
 - 重建首頁與案例頁：`python3 scripts/generate_site.py`
 - GitHub Pull Request 與 `main` 更新會自動執行相同檢查。
-- ChatGPT／Hermes 交接契約位於 `automation/`。
 - NAS 原始資料永遠唯讀；本 repo 只接收已策展、可公開的網站輸出。
 - 禁止直接推送 `main`，工作分支使用 `agent/*` 並透過 Pull Request 交付。
 
